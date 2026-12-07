@@ -1,6 +1,6 @@
 ---
 title: "Helping Your Agent Pick the Right MCP Tool"
-date: "2026-05-22"
+date: "2026-12-07"
 description: "Why agents grab the wrong MCP tool, and what users and tool builders can each do about it."
 ---
 
